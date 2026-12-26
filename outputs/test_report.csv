@@ -1,0 +1,10 @@
+Case,Input,Expected,Actual,Result
+T1,Original hours,Mean = 3.375,3.375,PASS
+T2,Original hours,Population variance = 1.859375,1.859375,PASS
+T3,Replace 6 with 25,Mean and variance increase; median unchanged,"{'mean': 5.75, 'median': 3.25, 'population_variance': 53.8125, 'sample_variance': 61.5, 'population_std': 7.335700375560605, 'sample_std': 7.842193570679061}",PASS
+T4,Constant vector [5]*8,Correlation is undefined (None),None,PASS
+T5,"[2,3] dot [4,5]",23,23,PASS
+T6,"Learning rate 0.1, first update",Weight = 1.866666667,1.866666666666667,PASS
+T7-0.01,Learning rate 0.01,Loss decreases on every update,0.3706574596058339,PASS
+T7-0.05,Learning rate 0.05,Loss decreases on every update,2.2439640234168127e-10,PASS
+T7-0.1,Learning rate 0.1,Loss decreases on every update,0.0,PASS

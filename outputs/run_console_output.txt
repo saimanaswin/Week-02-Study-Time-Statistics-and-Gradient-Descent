@@ -1,0 +1,37 @@
+Study hours: [1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 4.5, 6.0]
+Quiz marks: [45.0, 53.0, 51.0, 65.0, 70.0, 76.0, 82.0, 94.0]
+
+Descriptive statistics (hours):
+Mean: 3.375000
+Median: 3.250000
+Population Variance: 1.859375
+Sample Variance: 2.125000
+Population Std: 1.363589
+Sample Std: 1.457738
+
+Dot product [2, 3] · [4, 5]: 23.000000
+Population covariance (hours, marks): 21.125000
+Pearson correlation (hours, marks): 0.983756
+Correlation with constant vector: None (undefined)
+
+Outlier test (replace final 6 hours with 25 hours):
+Mean: 3.375000 -> 5.750000
+Median: 3.250000 -> 3.250000
+Population Variance: 1.859375 -> 53.812500
+
+Gradient descent (one-weight MSE; 20 updates):
+Rate 0.01: initial loss=18.666666667, final loss=0.370657460, final weight=1.718172751
+Rate 0.05: initial loss=18.666666667, final loss=0.000000000, final weight=1.999993066
+Rate 0.1: initial loss=18.666666667, final loss=0.000000000, final weight=2.000000000
+
+Validation checks:
+T1: PASS
+T2: PASS
+T3: PASS
+T4: PASS
+T5: PASS
+T6: PASS
+T7-0.01: PASS
+T7-0.05: PASS
+T7-0.1: PASS
+Overall: PASS (9/9)
